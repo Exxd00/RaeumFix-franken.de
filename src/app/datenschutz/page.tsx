@@ -82,16 +82,9 @@ export default function DatenschutzPage() {
             Datenschutzvorschriften sowie dieser Datenschutzerklärung.
           </p>
 
-          <h3>Hinweis zur verantwortlichen Stelle</h3>
-          <p>
-            Die verantwortliche Stelle für die Datenverarbeitung auf dieser
-            Website ist:
-          </p>
+          <h3>Kontakt zu Datenschutzfragen</h3>
           <p>
             Räumungsservice Franken
-            <br />
-            Hauptstraße 1<br />
-            90402 Nürnberg
             <br />
             Telefon: 0911-48007161
             <br />

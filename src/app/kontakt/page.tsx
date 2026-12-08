@@ -103,34 +103,19 @@ export default function KontaktPage() {
       {/* Contact Form */}
       <ContactForm />
 
-      {/* Address Section */}
+      {/* Service Area */}
       <section className="py-12 sm:py-16 bg-card">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-4 sm:mb-6">
-                Unser Standort
+                Unser Einsatzgebiet
               </h2>
               <p className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 leading-relaxed">
-                Wir sind zentral in Nürnberg ansässig und bedienen die gesamte
-                Region Franken. Von hier aus erreichen wir Sie schnell und
-                zuverlässig.
+                Wir übernehmen Räumungen in Nürnberg und der gesamten Region
+                Franken.
               </p>
               <div className="space-y-3 sm:space-y-4">
-                <div className="flex items-start gap-3 sm:gap-4">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-5 h-5 sm:w-6 sm:h-6 text-primary" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-sm sm:text-base mb-1">Adresse</h3>
-                    <p className="text-muted-foreground text-xs sm:text-sm">
-                      Räumungsservice Franken
-                      <br />
-                      Hauptstraße 1<br />
-                      90402 Nürnberg
-                    </p>
-                  </div>
-                </div>
                 <div className="flex items-start gap-3 sm:gap-4">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
                     <Phone className="w-5 h-5 sm:w-6 sm:h-6 text-primary" />
