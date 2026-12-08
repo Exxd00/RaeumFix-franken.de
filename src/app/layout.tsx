@@ -144,19 +144,6 @@ export default function RootLayout({
               url: "https://raeumungsservice-franken.de",
               telephone: "+49-911-48007161",
               email: "info@raeumungsservice-franken.de",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Hauptstraße 1",
-                addressLocality: "Nürnberg",
-                postalCode: "90402",
-                addressRegion: "Bayern",
-                addressCountry: "DE",
-              },
-              geo: {
-                "@type": "GeoCoordinates",
-                latitude: 49.4521,
-                longitude: 11.0767,
-              },
               openingHoursSpecification: [
                 {
                   "@type": "OpeningHoursSpecification",
